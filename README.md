@@ -15,7 +15,9 @@ python3 main.py
 This writes the one-line recipe to `/output/entry.txt`, or to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when that environment variable is set.
 Python standard library only; fully deterministic — no randomness, no
-clock, no network, no model calls, no keys.
+clock, no network, no model calls, no keys. Before writing, the program
+guards the bounty rules and fails loudly if the entry is not a single
+line of at most 200 characters.
 
 ## License
 
